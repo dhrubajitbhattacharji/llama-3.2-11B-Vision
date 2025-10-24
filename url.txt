@@ -1,1 +1,2 @@
 https://huggingface.co/unsloth/Llama-3.2-11B-Vision-Instruct-bnb-4bit
+SM issue fix: https://github.com/vllm-project/vllm/pull/19794
